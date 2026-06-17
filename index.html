@@ -1,0 +1,1331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RASOI Restaurant – We Cook Happiness | Jamalpur, Bihar</title>
+<meta name="description" content="RASOI Restaurant in Jamalpur, Bihar offers authentic North Indian, Chinese, Mughlai, and South Indian cuisine. Book a table or order online today.">
+<meta name="keywords" content="RASOI restaurant, Jamalpur restaurant, North Indian food, Chinese food Jamalpur, Biryani Jamalpur, Mughlai cuisine Bihar">
+<meta property="og:title" content="RASOI Restaurant – We Cook Happiness">
+<meta property="og:description" content="Authentic Indian, Chinese, Mughlai & South Indian Cuisine in Jamalpur, Bihar">
+<meta property="og:type" content="restaurant">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;700;900&family=Inter:wght@300;400;500;600&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --gold:#C9A84C;
+  --gold-light:#E8C97A;
+  --gold-dark:#8B6914;
+  --bg-dark:#0D0B07;
+  --bg-card:#161410;
+  --bg-glass:rgba(20,17,10,0.85);
+  --text-primary:#F5F0E8;
+  --text-muted:#A89878;
+  --text-dim:#6B5E44;
+  --border-gold:rgba(201,168,76,0.25);
+  --shadow-gold:0 0 40px rgba(201,168,76,0.08);
+  --radius-sm:8px;
+  --radius-md:16px;
+  --radius-lg:24px;
+  --transition:all 0.35s cubic-bezier(0.4,0,0.2,1);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;font-size:16px}
+body{background:var(--bg-dark);color:var(--text-primary);font-family:'Inter',sans-serif;overflow-x:hidden}
+
+/* Scrollbar */
+::-webkit-scrollbar{width:6px}
+::-webkit-scrollbar-track{background:#0D0B07}
+::-webkit-scrollbar-thumb{background:var(--gold-dark);border-radius:3px}
+
+/* ====== LOADER ====== */
+#loader{position:fixed;inset:0;background:var(--bg-dark);z-index:9999;display:flex;flex-direction:column;align-items:center;justify-content:center;transition:opacity 0.6s ease}
+#loader.hidden{opacity:0;pointer-events:none}
+.loader-logo{font-family:'Playfair Display',serif;font-size:3rem;color:var(--gold);letter-spacing:6px;animation:pulse 1.5s ease-in-out infinite}
+.loader-bar{width:200px;height:2px;background:rgba(201,168,76,0.2);margin-top:1.5rem;border-radius:2px;overflow:hidden}
+.loader-fill{height:100%;background:linear-gradient(90deg,transparent,var(--gold),transparent);animation:load 1.5s ease-in-out infinite}
+@keyframes pulse{0%,100%{opacity:0.6}50%{opacity:1}}
+@keyframes load{0%{transform:translateX(-100%)}100%{transform:translateX(200%)}}
+
+/* ====== NAV ====== */
+nav{position:fixed;top:0;left:0;right:0;z-index:1000;padding:1.25rem 2rem;display:flex;align-items:center;justify-content:space-between;transition:var(--transition)}
+nav.scrolled{background:var(--bg-glass);backdrop-filter:blur(20px);border-bottom:1px solid var(--border-gold);padding:0.9rem 2rem}
+.nav-brand{font-family:'Playfair Display',serif;font-size:1.6rem;font-weight:700;color:var(--gold);text-decoration:none;letter-spacing:3px}
+.nav-links{display:flex;align-items:center;gap:2rem;list-style:none}
+.nav-links a{color:var(--text-muted);text-decoration:none;font-size:0.85rem;font-weight:500;letter-spacing:1px;text-transform:uppercase;transition:var(--transition)}
+.nav-links a:hover{color:var(--gold)}
+.nav-cta{background:var(--gold);color:var(--bg-dark);padding:0.6rem 1.4rem;border-radius:4px;font-weight:600;font-size:0.8rem;letter-spacing:1px;text-transform:uppercase;text-decoration:none;transition:var(--transition)}
+.nav-cta:hover{background:var(--gold-light);color:var(--bg-dark)}
+.nav-toggle{display:none;flex-direction:column;gap:5px;cursor:pointer;padding:4px}
+.nav-toggle span{width:24px;height:2px;background:var(--gold);border-radius:2px;transition:var(--transition)}
+.mobile-menu{display:none;position:fixed;inset:0;background:var(--bg-dark);z-index:999;flex-direction:column;align-items:center;justify-content:center;gap:2.5rem}
+.mobile-menu.open{display:flex}
+.mobile-menu a{font-family:'Playfair Display',serif;font-size:2rem;color:var(--text-primary);text-decoration:none;transition:var(--transition)}
+.mobile-menu a:hover{color:var(--gold)}
+.dark-toggle{background:none;border:1px solid var(--border-gold);color:var(--text-muted);width:36px;height:36px;border-radius:50%;cursor:pointer;font-size:1rem;display:flex;align-items:center;justify-content:center;transition:var(--transition)}
+.dark-toggle:hover{border-color:var(--gold);color:var(--gold)}
+
+/* ====== HERO ====== */
+.hero{height:100vh;min-height:700px;position:relative;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.hero-bg{position:absolute;inset:0;background:url('https://lh3.googleusercontent.com/gps-cs-s/APNQkAGwaa27CO_52PJEYAMmPF3CM5PNLweSHi_3wxayJ6BTkD-RT21yAHyIpIOkYcTQrTqIP5-6_THmA2M-h8jAUDOjtBrAUlruldISua_XMFnWoIC68iYjY26pGzSwyTbHnIgF2ErAVtoMyFam=s1360-w1360-h1020-rw') center/cover no-repeat;transform:scale(1.1);transition:transform 8s ease}
+.hero-overlay{position:absolute;inset:0;background:linear-gradient(135deg,rgba(13,11,7,0.92) 0%,rgba(13,11,7,0.6) 60%,rgba(13,11,7,0.85) 100%)}
+.hero-particles{position:absolute;inset:0;pointer-events:none}
+.particle{position:absolute;width:2px;height:2px;background:var(--gold);border-radius:50%;animation:float linear infinite;opacity:0}
+.hero-content{position:relative;z-index:1;text-align:center;max-width:900px;padding:0 2rem}
+.hero-eyebrow{display:inline-flex;align-items:center;gap:0.75rem;font-size:0.75rem;letter-spacing:4px;text-transform:uppercase;color:var(--gold);margin-bottom:1.5rem}
+.hero-eyebrow::before,.hero-eyebrow::after{content:'';width:40px;height:1px;background:var(--gold);opacity:0.5}
+.hero-title{font-family:'Playfair Display',serif;font-size:clamp(2.5rem,7vw,5.5rem);font-weight:900;line-height:1.05;color:var(--text-primary);margin-bottom:1.5rem;opacity:0;transform:translateY(40px);animation:heroIn 1s ease 0.3s forwards}
+.hero-title span{color:var(--gold);display:block}
+.hero-sub{font-size:clamp(1rem,2vw,1.15rem);color:var(--text-muted);max-width:600px;margin:0 auto 2.5rem;line-height:1.7;opacity:0;animation:heroIn 1s ease 0.6s forwards}
+.hero-actions{display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;opacity:0;animation:heroIn 1s ease 0.9s forwards}
+@keyframes heroIn{to{opacity:1;transform:none}}
+.btn-primary{background:var(--gold);color:var(--bg-dark);padding:0.9rem 2.2rem;border-radius:4px;font-weight:700;font-size:0.85rem;letter-spacing:2px;text-transform:uppercase;text-decoration:none;transition:var(--transition);border:none;cursor:pointer}
+.btn-primary:hover{background:var(--gold-light);transform:translateY(-2px);box-shadow:0 8px 30px rgba(201,168,76,0.35)}
+.btn-outline{background:transparent;color:var(--gold);padding:0.9rem 2.2rem;border-radius:4px;font-weight:700;font-size:0.85rem;letter-spacing:2px;text-transform:uppercase;text-decoration:none;transition:var(--transition);border:1.5px solid var(--gold);cursor:pointer}
+.btn-outline:hover{background:rgba(201,168,76,0.1);transform:translateY(-2px)}
+.hero-scroll{position:absolute;bottom:2rem;left:50%;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:0.5rem;color:var(--text-dim);font-size:0.7rem;letter-spacing:3px;text-transform:uppercase;animation:bounce 2s ease infinite}
+.hero-scroll-arrow{width:1.5rem;height:1.5rem;border-right:1.5px solid var(--gold);border-bottom:1.5px solid var(--gold);transform:rotate(45deg);margin-top:4px}
+@keyframes bounce{0%,100%{transform:translateX(-50%) translateY(0)}50%{transform:translateX(-50%) translateY(6px)}}
+@keyframes float{0%{transform:translateY(0);opacity:0}10%{opacity:1}90%{opacity:0}100%{transform:translateY(-100vh);opacity:0}}
+.hero-badges{display:flex;gap:1.5rem;justify-content:center;margin-bottom:2rem;flex-wrap:wrap}
+.hero-badge{display:flex;align-items:center;gap:0.5rem;font-size:0.8rem;color:var(--text-muted)}
+.hero-badge strong{color:var(--gold)}
+.hero-badge-dot{width:4px;height:4px;background:var(--gold);border-radius:50%}
+
+/* ====== SECTION COMMON ====== */
+section{padding:6rem 2rem}
+.container{max-width:1200px;margin:0 auto}
+.section-label{font-size:0.7rem;letter-spacing:5px;text-transform:uppercase;color:var(--gold);margin-bottom:1rem;display:block}
+.section-title{font-family:'Playfair Display',serif;font-size:clamp(2rem,4vw,3rem);font-weight:700;color:var(--text-primary);line-height:1.2;margin-bottom:1.5rem}
+.section-sub{color:var(--text-muted);font-size:1rem;line-height:1.8;max-width:600px}
+.gold-line{width:60px;height:2px;background:var(--gold);margin:1.5rem 0;border-radius:2px}
+.text-center{text-align:center}
+.text-center .gold-line{margin:1.5rem auto}
+.text-center .section-sub{margin:0 auto}
+
+/* ====== REVEAL ANIMATION ====== */
+.reveal{opacity:0;transform:translateY(30px);transition:opacity 0.7s ease,transform 0.7s ease}
+.reveal.visible{opacity:1;transform:none}
+.reveal-left{opacity:0;transform:translateX(-30px);transition:opacity 0.7s ease,transform 0.7s ease}
+.reveal-left.visible{opacity:1;transform:none}
+.reveal-right{opacity:0;transform:translateX(30px);transition:opacity 0.7s ease,transform 0.7s ease}
+.reveal-right.visible{opacity:1;transform:none}
+
+/* ====== ABOUT ====== */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:5rem;align-items:center;margin-top:4rem}
+.about-images{position:relative;height:550px}
+.about-img-main{position:absolute;top:0;left:0;width:75%;height:80%;object-fit:cover;border-radius:var(--radius-md);border:1px solid var(--border-gold)}
+.about-img-accent{position:absolute;bottom:0;right:0;width:55%;height:55%;object-fit:cover;border-radius:var(--radius-md);border:3px solid var(--bg-dark);box-shadow:0 0 0 1px var(--border-gold)}
+.about-badge{position:absolute;top:50%;left:55%;transform:translate(-50%,-50%);background:var(--gold);color:var(--bg-dark);width:110px;height:110px;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;font-family:'Playfair Display',serif;text-align:center;z-index:2;box-shadow:0 10px 40px rgba(201,168,76,0.3)}
+.about-badge-num{font-size:1.8rem;font-weight:900;line-height:1}
+.about-badge-text{font-size:0.6rem;letter-spacing:2px;text-transform:uppercase;margin-top:2px}
+.about-features{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem;margin-top:2.5rem}
+.about-feature{display:flex;align-items:flex-start;gap:0.75rem}
+.about-feature-icon{width:40px;height:40px;background:rgba(201,168,76,0.1);border:1px solid var(--border-gold);border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:1.2rem;flex-shrink:0}
+.about-feature-text h4{font-size:0.9rem;font-weight:600;color:var(--text-primary);margin-bottom:2px}
+.about-feature-text p{font-size:0.8rem;color:var(--text-muted)}
+
+/* ====== SPECIALITIES ====== */
+.specialities{background:var(--bg-card)}
+.specials-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.5rem;margin-top:3rem}
+.special-card{background:rgba(255,255,255,0.03);border:1px solid var(--border-gold);border-radius:var(--radius-md);overflow:hidden;transition:var(--transition);cursor:pointer}
+.special-card:hover{transform:translateY(-8px);box-shadow:0 20px 60px rgba(201,168,76,0.15);border-color:rgba(201,168,76,0.5)}
+.special-card-img{height:200px;overflow:hidden;position:relative}
+.special-card-img img{width:100%;height:100%;object-fit:cover;transition:transform 0.6s ease}
+.special-card:hover .special-card-img img{transform:scale(1.08)}
+.special-badge{position:absolute;top:1rem;right:1rem;background:var(--gold);color:var(--bg-dark);font-size:0.7rem;font-weight:700;letter-spacing:1px;padding:4px 10px;border-radius:20px}
+.special-card-body{padding:1.25rem}
+.special-card-body h3{font-family:'Playfair Display',serif;font-size:1.1rem;color:var(--text-primary);margin-bottom:0.5rem}
+.special-card-body p{font-size:0.82rem;color:var(--text-muted);line-height:1.6;margin-bottom:1rem}
+.special-card-footer{display:flex;align-items:center;justify-content:space-between}
+.special-price{font-family:'Playfair Display',serif;font-size:1.2rem;color:var(--gold);font-weight:700}
+.special-rating{display:flex;align-items:center;gap:4px;font-size:0.8rem;color:var(--text-muted)}
+.stars{color:var(--gold);letter-spacing:1px;font-size:0.75rem}
+
+/* ====== MENU ====== */
+.menu-tabs{display:flex;gap:0.5rem;flex-wrap:wrap;margin-bottom:2.5rem;border-bottom:1px solid var(--border-gold);padding-bottom:1rem}
+.menu-tab{background:none;border:none;color:var(--text-muted);padding:0.5rem 1.2rem;font-size:0.82rem;letter-spacing:1px;text-transform:uppercase;cursor:pointer;border-radius:4px;transition:var(--transition);font-family:'Inter',sans-serif}
+.menu-tab:hover{color:var(--gold)}
+.menu-tab.active{background:var(--gold);color:var(--bg-dark);font-weight:600}
+.menu-search{position:relative;margin-bottom:2rem}
+.menu-search input{width:100%;max-width:400px;background:rgba(255,255,255,0.04);border:1px solid var(--border-gold);border-radius:8px;padding:0.8rem 1rem 0.8rem 2.8rem;color:var(--text-primary);font-size:0.9rem;outline:none;transition:var(--transition);font-family:'Inter',sans-serif}
+.menu-search input::placeholder{color:var(--text-dim)}
+.menu-search input:focus{border-color:rgba(201,168,76,0.5);background:rgba(255,255,255,0.06)}
+.menu-search-icon{position:absolute;left:1rem;top:50%;transform:translateY(-50%);color:var(--text-dim);font-size:0.9rem}
+.menu-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:1rem}
+.menu-item{display:flex;align-items:center;gap:1rem;background:rgba(255,255,255,0.03);border:1px solid var(--border-gold);border-radius:var(--radius-sm);padding:1rem;transition:var(--transition)}
+.menu-item:hover{border-color:rgba(201,168,76,0.4);background:rgba(201,168,76,0.04)}
+.menu-item-img{width:70px;height:70px;border-radius:8px;object-fit:cover;flex-shrink:0}
+.menu-item-info{flex:1}
+.menu-item-info h4{font-size:0.9rem;font-weight:600;color:var(--text-primary);margin-bottom:3px}
+.menu-item-info p{font-size:0.75rem;color:var(--text-muted);line-height:1.5}
+.menu-item-price{font-family:'Playfair Display',serif;font-size:1rem;color:var(--gold);font-weight:700;white-space:nowrap}
+.veg-icon{display:inline-block;width:12px;height:12px;border:1.5px solid #2ecc71;border-radius:2px;position:relative;margin-right:4px;vertical-align:middle;flex-shrink:0}
+.veg-icon::after{content:'';position:absolute;inset:2px;background:#2ecc71;border-radius:50%}
+.nonveg-icon{display:inline-block;width:12px;height:12px;border:1.5px solid #e74c3c;border-radius:2px;position:relative;margin-right:4px;vertical-align:middle;flex-shrink:0}
+.nonveg-icon::after{content:'▲';position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:#e74c3c;font-size:7px;line-height:12px;text-align:center}
+.hidden-item{display:none}
+
+/* ====== STATS ====== */
+.stats-section{background:linear-gradient(135deg,var(--bg-card) 0%,rgba(201,168,76,0.05) 100%);border-top:1px solid var(--border-gold);border-bottom:1px solid var(--border-gold)}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:2rem;text-align:center}
+.stat-item{padding:2rem 1rem}
+.stat-num{font-family:'Playfair Display',serif;font-size:3rem;font-weight:900;color:var(--gold);line-height:1}
+.stat-label{font-size:0.8rem;color:var(--text-muted);letter-spacing:2px;text-transform:uppercase;margin-top:0.5rem}
+.stat-icon{font-size:1.5rem;margin-bottom:0.5rem}
+
+/* ====== GALLERY ====== */
+.gallery{background:var(--bg-card)}
+.gallery-filters{display:flex;gap:0.5rem;flex-wrap:wrap;margin-bottom:2rem}
+.gallery-filter{background:none;border:1px solid var(--border-gold);color:var(--text-muted);padding:0.5rem 1.2rem;border-radius:20px;cursor:pointer;font-size:0.8rem;transition:var(--transition);font-family:'Inter',sans-serif}
+.gallery-filter:hover,.gallery-filter.active{background:var(--gold);border-color:var(--gold);color:var(--bg-dark);font-weight:600}
+.gallery-grid{columns:3;gap:1rem}
+.gallery-item{break-inside:avoid;margin-bottom:1rem;border-radius:var(--radius-sm);overflow:hidden;cursor:pointer;position:relative;display:block}
+.gallery-item img{width:100%;display:block;transition:transform 0.5s ease}
+.gallery-item:hover img{transform:scale(1.05)}
+.gallery-item-overlay{position:absolute;inset:0;background:rgba(201,168,76,0.15);opacity:0;transition:var(--transition);display:flex;align-items:center;justify-content:center}
+.gallery-item:hover .gallery-item-overlay{opacity:1}
+.gallery-zoom{color:white;font-size:2rem;text-shadow:0 2px 10px rgba(0,0,0,0.5)}
+.lightbox{display:none;position:fixed;inset:0;background:rgba(0,0,0,0.95);z-index:2000;align-items:center;justify-content:center}
+.lightbox.open{display:flex}
+.lightbox img{max-width:90vw;max-height:90vh;object-fit:contain;border-radius:var(--radius-sm)}
+.lightbox-close{position:absolute;top:1.5rem;right:1.5rem;color:white;font-size:2rem;cursor:pointer;background:none;border:none;line-height:1}
+
+/* ====== REVIEWS ====== */
+.reviews-slider{overflow:hidden;position:relative;margin-top:3rem}
+.reviews-track{display:flex;gap:1.5rem;transition:transform 0.5s ease}
+.review-card{background:rgba(255,255,255,0.03);border:1px solid var(--border-gold);border-radius:var(--radius-md);padding:2rem;min-width:360px;flex-shrink:0}
+.review-quote{font-size:3rem;color:var(--gold);opacity:0.3;line-height:0.8;margin-bottom:1rem;font-family:'Playfair Display',serif}
+.review-text{font-size:0.95rem;color:var(--text-muted);line-height:1.8;margin-bottom:1.5rem;font-style:italic}
+.review-author{display:flex;align-items:center;gap:1rem}
+.review-avatar{width:48px;height:48px;border-radius:50%;background:linear-gradient(135deg,var(--gold-dark),var(--gold));display:flex;align-items:center;justify-content:center;font-weight:700;color:var(--bg-dark);font-size:1.1rem;font-family:'Playfair Display',serif}
+.review-name{font-weight:600;color:var(--text-primary);font-size:0.9rem}
+.review-date{font-size:0.75rem;color:var(--text-dim);margin-top:2px}
+.reviews-nav{display:flex;gap:0.75rem;margin-top:2rem;justify-content:center}
+.reviews-nav button{width:40px;height:40px;border:1px solid var(--border-gold);background:none;color:var(--text-muted);border-radius:50%;cursor:pointer;font-size:1rem;transition:var(--transition)}
+.reviews-nav button:hover{border-color:var(--gold);color:var(--gold)}
+
+/* ====== RESERVATION ====== */
+.reservation-grid{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:start;margin-top:4rem}
+.reservation-info h3{font-family:'Playfair Display',serif;font-size:1.5rem;color:var(--text-primary);margin-bottom:1.5rem}
+.res-info-item{display:flex;gap:1rem;margin-bottom:1.5rem;align-items:flex-start}
+.res-info-icon{width:44px;height:44px;background:rgba(201,168,76,0.1);border:1px solid var(--border-gold);border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:1.1rem;flex-shrink:0}
+.res-info-text h4{font-size:0.9rem;font-weight:600;color:var(--text-primary);margin-bottom:2px}
+.res-info-text p{font-size:0.82rem;color:var(--text-muted);line-height:1.6}
+.form-card{background:rgba(255,255,255,0.03);border:1px solid var(--border-gold);border-radius:var(--radius-lg);padding:2.5rem}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.form-group{margin-bottom:1.25rem}
+.form-group label{display:block;font-size:0.78rem;letter-spacing:1.5px;text-transform:uppercase;color:var(--text-muted);margin-bottom:0.5rem;font-weight:500}
+.form-control{width:100%;background:rgba(255,255,255,0.04);border:1px solid var(--border-gold);border-radius:8px;padding:0.8rem 1rem;color:var(--text-primary);font-size:0.9rem;outline:none;transition:var(--transition);font-family:'Inter',sans-serif}
+.form-control::placeholder{color:var(--text-dim)}
+.form-control:focus{border-color:rgba(201,168,76,0.5);background:rgba(255,255,255,0.07)}
+select.form-control option{background:#1a1710;color:var(--text-primary)}
+.form-success{display:none;background:rgba(46,204,113,0.1);border:1px solid rgba(46,204,113,0.3);border-radius:8px;padding:1rem;color:#2ecc71;font-size:0.9rem;text-align:center;margin-top:1rem}
+
+/* ====== CART / ORDER ====== */
+.order-section{background:var(--bg-card)}
+.cart-area{position:sticky;top:100px}
+.cart-card{background:rgba(255,255,255,0.03);border:1px solid var(--border-gold);border-radius:var(--radius-md);padding:1.5rem}
+.cart-title{font-family:'Playfair Display',serif;font-size:1.2rem;color:var(--text-primary);margin-bottom:1.5rem;display:flex;justify-content:space-between;align-items:center}
+.cart-badge{background:var(--gold);color:var(--bg-dark);font-size:0.7rem;font-weight:700;padding:2px 8px;border-radius:10px}
+.cart-item{display:flex;align-items:center;gap:0.75rem;margin-bottom:1rem;padding-bottom:1rem;border-bottom:1px solid rgba(201,168,76,0.1)}
+.cart-item:last-child{border-bottom:none}
+.cart-item-name{flex:1;font-size:0.85rem;color:var(--text-primary)}
+.cart-qty{display:flex;align-items:center;gap:0.5rem}
+.qty-btn{width:24px;height:24px;background:rgba(201,168,76,0.1);border:1px solid var(--border-gold);color:var(--gold);border-radius:4px;cursor:pointer;font-size:0.9rem;display:flex;align-items:center;justify-content:center;transition:var(--transition)}
+.qty-btn:hover{background:var(--gold);color:var(--bg-dark)}
+.qty-num{font-size:0.85rem;font-weight:600;color:var(--text-primary);min-width:20px;text-align:center}
+.cart-item-price{font-size:0.85rem;color:var(--gold);font-weight:600;min-width:60px;text-align:right}
+.cart-total{display:flex;justify-content:space-between;align-items:center;border-top:1px solid var(--border-gold);padding-top:1rem;margin-top:0.5rem;font-size:1rem;font-weight:700;color:var(--text-primary)}
+.cart-total span:last-child{color:var(--gold)}
+.empty-cart{text-align:center;color:var(--text-dim);font-size:0.9rem;padding:2rem 0}
+.order-grid{display:grid;grid-template-columns:1fr 380px;gap:2rem;margin-top:3rem;align-items:start}
+
+/* ====== CONTACT ====== */
+.contact-grid{display:grid;grid-template-columns:1fr 1.5fr;gap:4rem;margin-top:4rem}
+.contact-info-cards{display:flex;flex-direction:column;gap:1.5rem}
+.contact-card{background:rgba(255,255,255,0.03);border:1px solid var(--border-gold);border-radius:var(--radius-sm);padding:1.5rem;display:flex;gap:1rem;align-items:flex-start}
+.contact-icon{width:44px;height:44px;background:rgba(201,168,76,0.1);border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:1.2rem;flex-shrink:0}
+.contact-text h4{font-size:0.85rem;font-weight:600;color:var(--text-primary);margin-bottom:4px}
+.contact-text p,.contact-text a{font-size:0.82rem;color:var(--text-muted);text-decoration:none;line-height:1.7}
+.contact-text a:hover{color:var(--gold)}
+.map-container{border-radius:var(--radius-md);overflow:hidden;border:1px solid var(--border-gold)}
+.map-container iframe{width:100%;height:350px;display:block}
+.whatsapp-btn{display:inline-flex;align-items:center;gap:0.75rem;background:#25D366;color:white;padding:0.9rem 2rem;border-radius:4px;text-decoration:none;font-weight:600;font-size:0.9rem;margin-top:1.5rem;transition:var(--transition)}
+.whatsapp-btn:hover{background:#1eb558;transform:translateY(-2px)}
+
+/* ====== FOOTER ====== */
+footer{background:#080704;border-top:1px solid var(--border-gold);padding:4rem 2rem 2rem}
+.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:3rem;margin-bottom:3rem}
+.footer-brand{font-family:'Playfair Display',serif;font-size:2rem;color:var(--gold);letter-spacing:3px;margin-bottom:1rem}
+.footer-desc{font-size:0.85rem;color:var(--text-dim);line-height:1.8;margin-bottom:1.5rem}
+.footer-social{display:flex;gap:0.75rem}
+.social-btn{width:38px;height:38px;border:1px solid var(--border-gold);border-radius:8px;display:flex;align-items:center;justify-content:center;color:var(--text-muted);text-decoration:none;transition:var(--transition);font-size:0.9rem}
+.social-btn:hover{border-color:var(--gold);color:var(--gold);background:rgba(201,168,76,0.08)}
+.footer-heading{font-size:0.75rem;letter-spacing:3px;text-transform:uppercase;color:var(--gold);margin-bottom:1.25rem;font-weight:600}
+.footer-links{list-style:none;display:flex;flex-direction:column;gap:0.75rem}
+.footer-links a{font-size:0.85rem;color:var(--text-dim);text-decoration:none;transition:var(--transition)}
+.footer-links a:hover{color:var(--gold)}
+.footer-hours li{font-size:0.82rem;color:var(--text-dim);display:flex;justify-content:space-between;gap:1rem;margin-bottom:0.5rem}
+.footer-bottom{border-top:1px solid rgba(201,168,76,0.1);padding-top:1.5rem;display:flex;justify-content:space-between;align-items:center;flex-wrap:gap}
+.footer-copy{font-size:0.8rem;color:var(--text-dim)}
+.newsletter-form{display:flex;gap:0.5rem}
+.newsletter-form input{background:rgba(255,255,255,0.05);border:1px solid var(--border-gold);border-radius:6px;padding:0.6rem 1rem;color:var(--text-primary);font-size:0.82rem;outline:none;font-family:'Inter',sans-serif;flex:1}
+.newsletter-form input::placeholder{color:var(--text-dim)}
+.newsletter-form button{background:var(--gold);color:var(--bg-dark);border:none;border-radius:6px;padding:0.6rem 1.2rem;font-size:0.82rem;font-weight:600;cursor:pointer;transition:var(--transition)}
+.newsletter-form button:hover{background:var(--gold-light)}
+
+/* ====== FLOATING BUTTONS ====== */
+.floating-wa{position:fixed;bottom:2rem;right:2rem;z-index:900;background:#25D366;color:white;width:56px;height:56px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:1.5rem;text-decoration:none;box-shadow:0 8px 25px rgba(37,211,102,0.4);animation:pulseWa 2s ease infinite;transition:var(--transition)}
+.floating-wa:hover{transform:scale(1.1)}
+@keyframes pulseWa{0%,100%{box-shadow:0 8px 25px rgba(37,211,102,0.4)}50%{box-shadow:0 8px 40px rgba(37,211,102,0.6)}}
+.back-to-top{position:fixed;bottom:5.5rem;right:2rem;z-index:900;background:rgba(201,168,76,0.15);border:1px solid var(--border-gold);color:var(--gold);width:44px;height:44px;border-radius:50%;display:none;align-items:center;justify-content:center;cursor:pointer;font-size:1.1rem;transition:var(--transition)}
+.back-to-top.show{display:flex}
+.back-to-top:hover{background:var(--gold);color:var(--bg-dark)}
+
+/* ====== LIGHT MODE ====== */
+body.light-mode{
+  --bg-dark:#FBF8F2;
+  --bg-card:#F2EDE0;
+  --bg-glass:rgba(251,248,242,0.9);
+  --text-primary:#1A1510;
+  --text-muted:#5A4D38;
+  --text-dim:#9A8C7A;
+  --border-gold:rgba(139,105,20,0.2);
+  --shadow-gold:0 0 40px rgba(139,105,20,0.05);
+}
+body.light-mode .hero-bg{filter:brightness(0.5)}
+body.light-mode .menu-item-img,.body.light-mode .about-img-main,.body.light-mode .about-img-accent{border-color:rgba(139,105,20,0.2)}
+
+/* ====== RESPONSIVE ====== */
+@media(max-width:1024px){
+  .about-grid,.reservation-grid,.contact-grid{grid-template-columns:1fr}
+  .about-images{height:400px}
+  .order-grid{grid-template-columns:1fr}
+  .stats-grid{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .gallery-grid{columns:2}
+}
+@media(max-width:768px){
+  section{padding:4rem 1.25rem}
+  .nav-links{display:none}
+  .nav-toggle{display:flex}
+  .hero-title{font-size:2.2rem}
+  .specials-grid{grid-template-columns:1fr}
+  .form-row{grid-template-columns:1fr}
+  .reviews-track{gap:1rem}
+  .review-card{min-width:300px}
+  .footer-grid{grid-template-columns:1fr}
+  .footer-bottom{flex-direction:column;gap:1rem;text-align:center}
+  .gallery-grid{columns:1}
+  .stats-grid{grid-template-columns:1fr 1fr}
+  .hero-badges{gap:1rem}
+}
+</style>
+</head>
+<body>
+
+<!-- LOADER -->
+<div id="loader">
+  <div class="loader-logo">THE MUNGERIAN'S</div>
+  <div style="font-size:0.7rem;letter-spacing:4px;color:var(--text-dim);margin-top:0.5rem">WE COOK HAPPINESS</div>
+  <div class="loader-bar"><div class="loader-fill"></div></div>
+</div>
+
+<!-- NAV -->
+<nav id="navbar">
+  <a href="#" class="nav-brand">THE MUNGERIAN'S</a>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#menu">Menu</a></li>
+    <li><a href="#gallery">Gallery</a></li>
+    <li><a href="#reservation">Reservations</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <div style="display:flex;align-items:center;gap:1rem">
+    <button class="dark-toggle" onclick="toggleMode()" title="Toggle theme">🌙</button>
+    <a href="#order" class="nav-cta">Order Now</a>
+    <div class="nav-toggle" onclick="toggleMobile()">
+      <span></span><span></span><span></span>
+    </div>
+  </div>
+</nav>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#about" onclick="toggleMobile()">About</a>
+  <a href="#menu" onclick="toggleMobile()">Menu</a>
+  <a href="#gallery" onclick="toggleMobile()">Gallery</a>
+  <a href="#reservation" onclick="toggleMobile()">Reservations</a>
+  <a href="#order" onclick="toggleMobile()">Order Online</a>
+  <a href="#contact" onclick="toggleMobile()">Contact</a>
+</div>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-bg" id="heroBg"></div>
+  <div class="hero-overlay"></div>
+  <div class="hero-particles" id="particles"></div>
+  <div class="hero-content">
+    <div class="hero-eyebrow">Jamalpur, Bihar • Est. 2015</div>
+    <h1 class="hero-title">
+      Experience Authentic<br>
+      <span>Taste at Rasoi</span>
+    </h1>
+    <p class="hero-sub">Delicious Indian, Chinese, Mughlai & South Indian Cuisine crafted with love and the finest fresh ingredients.</p>
+    <div class="hero-badges">
+      <div class="hero-badge"><strong>⭐ 3.9</strong> Google Rating</div>
+      <div class="hero-badge-dot"></div>
+      <div class="hero-badge">10,000+ Happy Customers</div>
+      <div class="hero-badge-dot"></div>
+      <div class="hero-badge">₹200–₹400 per person</div>
+    </div>
+    <div class="hero-actions">
+      <a href="#order" class="btn-primary">Order Online</a>
+      <a href="#reservation" class="btn-outline">Book a Table</a>
+      <a href="#menu" class="btn-outline">Explore Menu</a>
+    </div>
+  </div>
+  <div class="hero-scroll">Scroll<div class="hero-scroll-arrow"></div></div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-images reveal-left">
+        <img class="about-img-main" src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=800&q=80" alt="Rasoi Restaurant interior">
+        <img class="about-img-accent" src="https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?w=600&q=80" alt="Fresh food preparation">
+        <div class="about-badge">
+          <div class="about-badge-num">10+</div>
+          <div class="about-badge-text">Years of<br>Excellence</div>
+        </div>
+      </div>
+      <div class="reveal-right">
+        <span class="section-label">Our Story</span>
+        <h2 class="section-title">A Legacy of Flavour & Warmth</h2>
+        <div class="gold-line"></div>
+        <p style="color:var(--text-muted);line-height:1.9;margin-bottom:1rem">
+          Nestled along Jamalpur Railway Station Road, Rasoi was born from a simple belief — that great food brings people together. Since 2015, we have been serving the heartiest meals to families, travellers, and food lovers who step through our doors.
+        </p>
+        <p style="color:var(--text-muted);line-height:1.9;margin-bottom:2rem">
+          From aromatic biryanis to sizzling tandoori delights, every dish is a labour of love, prepared by seasoned chefs using locally sourced, fresh ingredients every single day.
+        </p>
+        <div class="about-features">
+          <div class="about-feature">
+            <div class="about-feature-icon">🌿</div>
+            <div class="about-feature-text">
+              <h4>Fresh Ingredients</h4>
+              <p>Sourced locally every morning</p>
+            </div>
+          </div>
+          <div class="about-feature">
+            <div class="about-feature-icon">👨‍🍳</div>
+            <div class="about-feature-text">
+              <h4>Expert Chefs</h4>
+              <p>10+ years of culinary mastery</p>
+            </div>
+          </div>
+          <div class="about-feature">
+            <div class="about-feature-icon">👨‍👩‍👧</div>
+            <div class="about-feature-text">
+              <h4>Family Friendly</h4>
+              <p>Warm, welcoming atmosphere</p>
+            </div>
+          </div>
+          <div class="about-feature">
+            <div class="about-feature-icon">🏆</div>
+            <div class="about-feature-text">
+              <h4>Quality First</h4>
+              <p>Uncompromising standards</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<section class="stats-section" style="padding:3rem 2rem">
+  <div class="container">
+    <div class="stats-grid">
+      <div class="stat-item reveal">
+        <div class="stat-icon">⭐</div>
+        <div class="stat-num" data-target="794">0</div>
+        <div class="stat-label">Customer Reviews</div>
+      </div>
+      <div class="stat-item reveal">
+        <div class="stat-icon">😊</div>
+        <div class="stat-num" data-target="10000">0</div>
+        <div class="stat-label">Happy Customers</div>
+      </div>
+      <div class="stat-item reveal">
+        <div class="stat-icon">🍽️</div>
+        <div class="stat-num" data-target="50">0</div>
+        <div class="stat-label">Signature Dishes</div>
+      </div>
+      <div class="stat-item reveal">
+        <div class="stat-icon">🌿</div>
+        <div class="stat-num" data-target="365">0</div>
+        <div class="stat-label">Days Fresh Ingredients</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SPECIALITIES -->
+<section class="specialities" id="specialities">
+  <div class="container">
+    <div class="text-center reveal">
+      <span class="section-label">Chef's Selections</span>
+      <h2 class="section-title">Our Signature Dishes</h2>
+      <div class="gold-line"></div>
+      <p class="section-sub">Each dish is prepared with passion, using age-old recipes perfected over decades of culinary tradition.</p>
+    </div>
+    <div class="specials-grid">
+
+      <div class="special-card reveal">
+        <div class="special-card-img">
+          <img src="https://images.unsplash.com/photo-1563379091339-03246963d096?w=600&q=80" alt="Chicken Biryani" loading="lazy">
+          <div class="special-badge">Bestseller</div>
+        </div>
+        <div class="special-card-body">
+          <h3>Chicken Biryani</h3>
+          <p>Fragrant long-grain basmati layered with slow-cooked spiced chicken and saffron — a timeless Mughlai classic.</p>
+          <div class="special-card-footer">
+            <span class="special-price">₹220</span>
+            <span class="special-rating"><span class="stars">★★★★★</span> 4.8</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="special-card reveal">
+        <div class="special-card-img">
+          <img src="https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?w=600&q=80" alt="Butter Chicken" loading="lazy">
+          <div class="special-badge">Must Try</div>
+        </div>
+        <div class="special-card-body">
+          <h3>Butter Chicken</h3>
+          <p>Tender chicken in a velvety tomato-butter gravy, slow-simmered with aromatic spices. The ultimate comfort dish.</p>
+          <div class="special-card-footer">
+            <span class="special-price">₹240</span>
+            <span class="special-rating"><span class="stars">★★★★★</span> 4.9</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="special-card reveal">
+        <div class="special-card-img">
+          <img src="https://images.unsplash.com/photo-1631452180539-96aca7d48617?w=600&q=80" alt="Kadhai Chicken" loading="lazy">
+        </div>
+        <div class="special-card-body">
+          <h3>Kadhai Chicken</h3>
+          <p>Robust chicken stir-fried with bell peppers and whole spices in a traditional iron wok — bold and smoky.</p>
+          <div class="special-card-footer">
+            <span class="special-price">₹230</span>
+            <span class="special-rating"><span class="stars">★★★★½</span> 4.6</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="special-card reveal">
+        <div class="special-card-img">
+          <img src="https://images.unsplash.com/photo-1585937421612-70a008356fbe?w=600&q=80" alt="Paneer Handi" loading="lazy">
+          <div class="special-badge">Veg Special</div>
+        </div>
+        <div class="special-card-body">
+          <h3>Paneer Handi</h3>
+          <p>Cottage cheese cubes simmered in a rich onion-cashew gravy, served piping hot in a traditional clay pot.</p>
+          <div class="special-card-footer">
+            <span class="special-price">₹200</span>
+            <span class="special-rating"><span class="stars">★★★★½</span> 4.7</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="special-card reveal">
+        <div class="special-card-img">
+          <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=600&q=80" alt="Mushroom Do Pyaza" loading="lazy">
+        </div>
+        <div class="special-card-body">
+          <h3>Mushroom Do Pyaza</h3>
+          <p>Earthy button mushrooms cooked with double the onions and aromatic masala — a North Indian delicacy.</p>
+          <div class="special-card-footer">
+            <span class="special-price">₹180</span>
+            <span class="special-rating"><span class="stars">★★★★</span> 4.4</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="special-card reveal">
+        <div class="special-card-img">
+          <img src="https://images.unsplash.com/photo-1596797038530-2c107229654b?w=600&q=80" alt="Veg Hyderabadi Biryani" loading="lazy">
+        </div>
+        <div class="special-card-body">
+          <h3>Veg Hyderabadi Biryani</h3>
+          <p>Dum-cooked seasonal vegetables with saffron-scented basmati — Hyderabad's most celebrated vegetarian recipe.</p>
+          <div class="special-card-footer">
+            <span class="special-price">₹190</span>
+            <span class="special-rating"><span class="stars">★★★★½</span> 4.5</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="special-card reveal">
+        <div class="special-card-img">
+          <img src="https://images.unsplash.com/photo-1612929633738-8fe44f7ec841?w=600&q=80" alt="Paneer Noodles" loading="lazy">
+        </div>
+        <div class="special-card-body">
+          <h3>Paneer Noodles</h3>
+          <p>Indo-Chinese stir-fried noodles with fresh paneer, colourful vegetables, and our signature wok sauce.</p>
+          <div class="special-card-footer">
+            <span class="special-price">₹160</span>
+            <span class="special-rating"><span class="stars">★★★★</span> 4.3</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="special-card reveal">
+        <div class="special-card-img">
+          <img src="https://images.unsplash.com/photo-1569718212165-3a8278d5f624?w=600&q=80" alt="Chicken Chow Mein" loading="lazy">
+          <div class="special-badge">Popular</div>
+        </div>
+        <div class="special-card-body">
+          <h3>Chicken Chow Mein</h3>
+          <p>Wok-tossed egg noodles with tender chicken strips, spring onion, and house chilli-soy dressing.</p>
+          <div class="special-card-footer">
+            <span class="special-price">₹180</span>
+            <span class="special-rating"><span class="stars">★★★★½</span> 4.6</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="special-card reveal">
+        <div class="special-card-img">
+          <img src="https://images.unsplash.com/photo-1606491956689-2ea866880c84?w=600&q=80" alt="Tandoori Momos" loading="lazy">
+          <div class="special-badge">New</div>
+        </div>
+        <div class="special-card-body">
+          <h3>Tandoori Momos</h3>
+          <p>Steamed momos kissed by the tandoor — crispy outside, juicy inside, served with fiery Szechuan chutney.</p>
+          <div class="special-card-footer">
+            <span class="special-price">₹140</span>
+            <span class="special-rating"><span class="stars">★★★★★</span> 4.8</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="special-card reveal">
+        <div class="special-card-img">
+          <img src="https://images.unsplash.com/photo-1565557623262-b51c2513a641?w=600&q=80" alt="Butter Naan" loading="lazy">
+        </div>
+        <div class="special-card-body">
+          <h3>Butter Naan</h3>
+          <p>Fluffy leavened bread pulled fresh from the tandoor, generously brushed with golden cultured butter.</p>
+          <div class="special-card-footer">
+            <span class="special-price">₹40</span>
+            <span class="special-rating"><span class="stars">★★★★½</span> 4.7</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- MENU -->
+<section id="menu">
+  <div class="container">
+    <div class="text-center reveal">
+      <span class="section-label">Full Menu</span>
+      <h2 class="section-title">What We Serve</h2>
+      <div class="gold-line"></div>
+    </div>
+    <div class="menu-search">
+      <span class="menu-search-icon">🔍</span>
+      <input type="text" placeholder="Search dishes..." id="menuSearch" oninput="filterMenu()">
+    </div>
+    <div class="menu-tabs" id="menuTabs">
+      <button class="menu-tab active" onclick="switchTab(this,'all')">All</button>
+      <button class="menu-tab" onclick="switchTab(this,'starters')">Starters</button>
+      <button class="menu-tab" onclick="switchTab(this,'main')">Main Course</button>
+      <button class="menu-tab" onclick="switchTab(this,'biryani')">Biryani</button>
+      <button class="menu-tab" onclick="switchTab(this,'chinese')">Chinese</button>
+      <button class="menu-tab" onclick="switchTab(this,'momos')">Momos</button>
+      <button class="menu-tab" onclick="switchTab(this,'south')">South Indian</button>
+      <button class="menu-tab" onclick="switchTab(this,'desserts')">Desserts</button>
+      <button class="menu-tab" onclick="switchTab(this,'beverages')">Beverages</button>
+    </div>
+    <div class="menu-grid" id="menuGrid">
+      <!-- Starters -->
+      <div class="menu-item" data-cat="starters" data-name="Veg Spring Roll"><span class="veg-icon"></span><img class="menu-item-img" src="https://images.unsplash.com/photo-1541014741259-de529411b96a?w=200&q=70" alt="" loading="lazy"><div class="menu-item-info"><h4>Veg Spring Roll</h4><p>Crispy rolls stuffed with stir-fried vegetables</p></div><span class="menu-item-price">₹110</span></div>
+      <div class="menu-item" data-cat="starters" data-name="Chicken Tikka"><span class="nonveg-icon"></span><img class="menu-item-img" src="https://images.unsplash.com/photo-1599487489237-0960b84d68b7?w=200&q=70" alt="" loading="lazy"><div class="menu-item-info"><h4>Chicken Tikka</h4><p>Marinated chicken pieces grilled in tandoor</p></div><span class="menu-item-price">₹220</span></div>
+      <div class="menu-item" data-cat="starters" data-name="Paneer Tikka"><span class="veg-icon"></span><img class="menu-item-img" src="https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8?w=200&q=70" alt="" loading="lazy"><div class="menu-item-info"><h4>Paneer Tikka</h4><p>Cottage cheese cubes in yoghurt marinade, tandoor-grilled</p></div><span class="menu-item-price">₹190</span></div>
+      <div class="menu-item" data-cat="starters" data-name="Hara Bhara Kebab"><span class="veg-icon"></span><img class="menu-item-img" src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=200&q=70" alt="" loading="lazy"><div class="menu-item-info"><h4>Hara Bhara Kebab</h4><p>Spinach and green peas kebab, pan-fried golden</p></div><span class="menu-item-price">₹150</span></div>
+
+      <!-- Main Course -->
+      <div class="menu-item" data-cat="main" data-name="Butter Chicken"><span class="nonveg-icon"></span><img class="menu-item-img" src="https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?w=200&q=70" alt="" loading="lazy"><div class="menu-item-info"><h4>Butter Chicken</h4><p>Creamy tomato-based curry with tender chicken</p></div><span class="menu-item-price">₹240</span></div>
+      <div class="menu-item" data-cat="main" data-name="Paneer Butter Masala"><span class="veg-icon"></span><img class="menu-item-img" src="https://images.unsplash.com/photo-1585937421612-70a008356fbe?w=200&q=70" alt="" loading="lazy"><div class="menu-item-info"><h4>Paneer Butter Masala</h4><p>Rich paneer curry in aromatic butter-tomato gravy</p></div><span class="menu-item-price">₹200</span></div>
+      <div class="menu-item" data-cat="main" data-name="Dal Makhani"><span class="veg-icon"></span><img class="menu-item-img" src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?w=200&q=70" alt="" loading="lazy"><div class="menu-item-info"><h4>Dal Makhani</h4><p>Slow-cooked black lentils with cream and butter</p></div><span class="menu-item-price">₹160</span></div>
+      <div class="menu-item" data-cat="main" data-name="Kadhai Chicken"><span class="nonveg-icon"></span><img class="menu-item-img" src="https://images.unsplash.com/photo-1631452180539-96aca7d48617?w=200&q=70" alt="" loading="lazy"><div class="menu-item-info"><h4>Kadhai Chicken</h4><p>Bold chicken with capsicum in spiced wok gravy</p></div><span class="menu-item-price">₹230</span></div>
+      <div class="menu-item" data-cat="main" data-name="Shahi Paneer"><span class="veg-icon"></span><img class="menu-item-img" src="https://images.unsplash.com/photo-1574653853027-5382a3d23a15?w=200&q=70" alt="" loading="lazy"><div class="menu-item-info"><h4>Shahi Paneer</h4><p>Cottage cheese in a regal cashew and cream gravy</p></div><span class="menu-item-price">₹210</span></div>
+      <div class="menu-item" data-cat="main" data-name="Mutton Rogan Josh"><span class="nonveg-icon"></span><img class="menu-item-img" src="https://images.unsplash.com/photo-1585937421612-70a008356fbe?w=200&q=70" alt="" loading="lazy"><div class="menu-item-info"><h4>Mutton Rogan Josh</h4><p>Kashmiri-spiced slow-cooked lamb curry</p></div><span class="menu-item-price">₹320</span></div>
+
+      <!-- Biryani -->
+      <div class="menu-item" data-cat="biryani" data-name="Chicken Biryani"><span class="nonveg-icon"></span><img class="menu-item-img" src="https://images.unsplash.com/photo-1563379091339-03246963d096?w=200&q=70" alt="" loading="lazy"><div class="menu-item-info"><h4>Chicken Biryani</h4><p>Aromatic basmati with layered spiced chicken</p></div><span class="menu-item-price">₹220</span></div>
+      <div class="menu-item" data-cat="biryani" data-name="Mutton Biryani"><span class="nonveg-icon"></span><img class="menu-item-img" src="https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=200&q=70" alt="" loading="lazy"><div class="menu-item-info"><h4>Mutton Biryani</h4><p>Tender mutton pieces dum-cooked in aromatic rice</p></div><span class="menu-item-price">₹280</span></div>
+      <div class="menu-item" data-cat="biryani" data-name="Veg Hyderabadi Biryani"><span class="veg-icon"></span><img class="menu-item-img" src="https://images.unsplash.com/photo-1596797038530-2c107229654b?w=200&q=70" alt="" loading="lazy"><div class="menu-item-info"><h4>Veg Hyderabadi Biryani</h4><p>Seasonal vegetables in dum-cooked saffron rice</p></div><span class="menu-item-price">₹190</span></div>
+      <div class="menu-item" data-cat="biryani" data-name="Egg Biryani"><span class="nonveg-icon"></span><img class="menu-item-img" src="https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?w=200&q=70" alt="" loading="lazy"><div class="menu-item-info"><h4>Egg Biryani</h4><p>Boiled eggs layered with flavoured basmati rice</p></div><span class="menu-item-price">₹170</span></div>
+
+      <!-- Chinese -->
+      <div class="menu-item" data-cat="chinese" data-name="Chicken Chow Mein"><span class="nonveg-icon"></span><img class="menu-item-img" src="https://images.unsplash.com/photo-1569718212165-3a8278d5f624?w=200&q=70" alt="" loading="lazy"><div class="menu-item-info"><h4>Chicken Chow Mein</h4><p>Stir-fried noodles with chicken and vegetables</p></div><span class="menu-item-price">₹180</span></div>
+      <div class="menu-item" data-cat="chinese" data-name="Paneer Noodles"><span class="veg-icon"></span><img class="menu-item-img" src="https://images.unsplash.com/photo-1612929633738-8fe44f7ec841?w=200&q=70" alt="" loading="lazy"><div class="menu-item-info"><h4>Paneer Noodles</h4><p>Indo-Chinese noodles with cottage cheese</p></div><span class="menu-item-price">₹160</span></div>
+      <div class="menu-item" data-cat="chinese" data-name="Chicken Manchurian"><span class="nonveg-icon"></span><img class="menu-item-img" src="https://images.unsplash.com/photo-1604908177453-7462950a6a3b?w=200&q=70" alt="" loading="lazy"><div class="menu-item-info"><h4>Chicken Manchurian</h4><p>Crispy chicken balls in tangy soy-garlic sauce</p></div><span class="menu-item-price">₹200</span></div>
+      <div class="menu-item" data-cat="chinese" data-name="Veg Fried Rice"><span class="veg-icon"></span><img class="menu-item-img" src="https://images.unsplash.com/photo-1603133872878-684f208fb84b?w=200&q=70" alt="" loading="lazy"><div class="menu-item-info"><h4>Veg Fried Rice</h4><p>Wok-tossed rice with seasonal vegetables</p></div><span class="menu-item-price">₹140</span></div>
+
+      <!-- Momos -->
+      <div class="menu-item" data-cat="momos" data-name="Tandoori Momos"><span class="nonveg-icon"></span><img class="menu-item-img" src="https://images.unsplash.com/photo-1606491956689-2ea866880c84?w=200&q=70" alt="" loading="lazy"><div class="menu-item-info"><h4>Tandoori Momos</h4><p>Smoky tandoor-finished momos with spicy chutney</p></div><span class="menu-item-price">₹140</span></div>
+      <div class="menu-item" data-cat="momos" data-name="Steamed Chicken Momos"><span class="nonveg-icon"></span><img class="menu-item-img" src="https://images.unsplash.com/photo-1573225342350-16731dd9bf83?w=200&q=70" alt="" loading="lazy"><div class="menu-item-info"><h4>Steamed Chicken Momos</h4><p>Juicy chicken dumplings with ginger-chilli dip</p></div><span class="menu-item-price">₹120</span></div>
+      <div class="menu-item" data-cat="momos" data-name="Paneer Momos"><span class="veg-icon"></span><img class="menu-item-img" src="https://images.unsplash.com/photo-1565557623262-b51c2513a641?w=200&q=70" alt="" loading="lazy"><div class="menu-item-info"><h4>Paneer Momos</h4><p>Steamed momos stuffed with spiced cottage cheese</p></div><span class="menu-item-price">₹110</span></div>
+
+      <!-- South Indian -->
+      <div class="menu-item" data-cat="south" data-name="Masala Dosa"><span class="veg-icon"></span><img class="menu-item-img" src="https://images.unsplash.com/photo-1630408656834-8cff76b36da4?w=200&q=70" alt="" loading="lazy"><div class="menu-item-info"><h4>Masala Dosa</h4><p>Crispy rice crepe with spiced potato filling</p></div><span class="menu-item-price">₹120</span></div>
+      <div class="menu-item" data-cat="south" data-name="Idli Sambhar"><span class="veg-icon"></span><img class="menu-item-img" src="https://images.unsplash.com/photo-1589301760014-d929f3979dbc?w=200&q=70" alt="" loading="lazy"><div class="menu-item-info"><h4>Idli Sambhar</h4><p>Steamed rice cakes with lentil soup and chutney</p></div><span class="menu-item-price">₹90</span></div>
+      <div class="menu-item" data-cat="south" data-name="Uttapam"><span class="veg-icon"></span><img class="menu-item-img" src="https://images.unsplash.com/photo-1606491956689-2ea866880c84?w=200&q=70" alt="" loading="lazy"><div class="menu-item-info"><h4>Onion Uttapam</h4><p>Thick rice pancake topped with caramelised onion</p></div><span class="menu-item-price">₹110</span></div>
+
+      <!-- Desserts -->
+      <div class="menu-item" data-cat="desserts" data-name="Gulab Jamun"><span class="veg-icon"></span><img class="menu-item-img" src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=200&q=70" alt="" loading="lazy"><div class="menu-item-info"><h4>Gulab Jamun</h4><p>Soft milk dumplings soaked in rose sugar syrup</p></div><span class="menu-item-price">₹80</span></div>
+      <div class="menu-item" data-cat="desserts" data-name="Kheer"><span class="veg-icon"></span><img class="menu-item-img" src="https://images.unsplash.com/photo-1547592180-85f173990554?w=200&q=70" alt="" loading="lazy"><div class="menu-item-info"><h4>Kheer</h4><p>Creamy rice pudding with cardamom and almonds</p></div><span class="menu-item-price">₹90</span></div>
+      <div class="menu-item" data-cat="desserts" data-name="Ice Cream"><span class="veg-icon"></span><img class="menu-item-img" src="https://images.unsplash.com/photo-1551024506-0bccd828d307?w=200&q=70" alt="" loading="lazy"><div class="menu-item-info"><h4>Ice Cream (2 Scoops)</h4><p>Choice of vanilla, mango, chocolate, or strawberry</p></div><span class="menu-item-price">₹80</span></div>
+
+      <!-- Beverages -->
+      <div class="menu-item" data-cat="beverages" data-name="Mango Lassi"><span class="veg-icon"></span><img class="menu-item-img" src="https://images.unsplash.com/photo-1553530666-ba11a7da3888?w=200&q=70" alt="" loading="lazy"><div class="menu-item-info"><h4>Mango Lassi</h4><p>Thick yoghurt blended with Alphonso mango pulp</p></div><span class="menu-item-price">₹80</span></div>
+      <div class="menu-item" data-cat="beverages" data-name="Sweet Lassi"><span class="veg-icon"></span><img class="menu-item-img" src="https://images.unsplash.com/photo-1545039757-c18ae019a74f?w=200&q=70" alt="" loading="lazy"><div class="menu-item-info"><h4>Sweet Lassi</h4><p>Chilled sweetened yoghurt drink with cardamom</p></div><span class="menu-item-price">₹60</span></div>
+      <div class="menu-item" data-cat="beverages" data-name="Masala Chai"><span class="veg-icon"></span><img class="menu-item-img" src="https://images.unsplash.com/photo-1561336313-0bd5e0b27ec8?w=200&q=70" alt="" loading="lazy"><div class="menu-item-info"><h4>Masala Chai</h4><p>Spiced Indian tea brewed with ginger and cardamom</p></div><span class="menu-item-price">₹30</span></div>
+      <div class="menu-item" data-cat="beverages" data-name="Fresh Lime Soda"><span class="veg-icon"></span><img class="menu-item-img" src="https://images.unsplash.com/photo-1607623814075-e51df1bdc82f?w=200&q=70" alt="" loading="lazy"><div class="menu-item-info"><h4>Fresh Lime Soda</h4><p>Zesty lime with soda — sweet, salted, or masala</p></div><span class="menu-item-price">₹50</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="gallery" id="gallery">
+  <div class="container">
+    <div class="text-center reveal">
+      <span class="section-label">Visual Story</span>
+      <h2 class="section-title">A Feast for the Eyes</h2>
+      <div class="gold-line"></div>
+    </div>
+    <div class="gallery-filters reveal">
+      <button class="gallery-filter active" onclick="filterGallery(this,'all')">All</button>
+      <button class="gallery-filter" onclick="filterGallery(this,'interior')">Interior</button>
+      <button class="gallery-filter" onclick="filterGallery(this,'food')">Food</button>
+      <button class="gallery-filter" onclick="filterGallery(this,'chef')">Chef Specials</button>
+    </div>
+    <div class="gallery-grid reveal" id="galleryGrid">
+      <div class="gallery-item" data-cat="food" onclick="openLightbox('https://images.unsplash.com/photo-1563379091339-03246963d096?w=1200&q=85')">
+        <img src="https://images.unsplash.com/photo-1563379091339-03246963d096?w=600&q=70" alt="Biryani" loading="lazy">
+        <div class="gallery-item-overlay"><div class="gallery-zoom">⊕</div></div>
+      </div>
+      <div class="gallery-item" data-cat="interior" onclick="openLightbox('https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=1200&q=85')">
+        <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=600&q=70" alt="Interior" loading="lazy">
+        <div class="gallery-item-overlay"><div class="gallery-zoom">⊕</div></div>
+      </div>
+      <div class="gallery-item" data-cat="food" onclick="openLightbox('https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?w=1200&q=85')">
+        <img src="https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?w=600&q=70" alt="Butter Chicken" loading="lazy">
+        <div class="gallery-item-overlay"><div class="gallery-zoom">⊕</div></div>
+      </div>
+      <div class="gallery-item" data-cat="chef" onclick="openLightbox('https://images.unsplash.com/photo-1593759608142-e976b59ec622?w=1200&q=85')">
+        <img src="https://images.unsplash.com/photo-1593759608142-e976b59ec622?w=600&q=70" alt="Chef" loading="lazy">
+        <div class="gallery-item-overlay"><div class="gallery-zoom">⊕</div></div>
+      </div>
+      <div class="gallery-item" data-cat="food" onclick="openLightbox('https://images.unsplash.com/photo-1585937421612-70a008356fbe?w=1200&q=85')">
+        <img src="https://images.unsplash.com/photo-1585937421612-70a008356fbe?w=600&q=70" alt="Curry" loading="lazy">
+        <div class="gallery-item-overlay"><div class="gallery-zoom">⊕</div></div>
+      </div>
+      <div class="gallery-item" data-cat="interior" onclick="openLightbox('https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=1200&q=85')">
+        <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=600&q=70" alt="Dining" loading="lazy">
+        <div class="gallery-item-overlay"><div class="gallery-zoom">⊕</div></div>
+      </div>
+      <div class="gallery-item" data-cat="food" onclick="openLightbox('https://images.unsplash.com/photo-1599487489237-0960b84d68b7?w=1200&q=85')">
+        <img src="https://images.unsplash.com/photo-1599487489237-0960b84d68b7?w=600&q=70" alt="Tikka" loading="lazy">
+        <div class="gallery-item-overlay"><div class="gallery-zoom">⊕</div></div>
+      </div>
+      <div class="gallery-item" data-cat="chef" onclick="openLightbox('https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=1200&q=85')">
+        <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=600&q=70" alt="Chef cooking" loading="lazy">
+        <div class="gallery-item-overlay"><div class="gallery-zoom">⊕</div></div>
+      </div>
+      <div class="gallery-item" data-cat="food" onclick="openLightbox('https://images.unsplash.com/photo-1569718212165-3a8278d5f624?w=1200&q=85')">
+        <img src="https://images.unsplash.com/photo-1569718212165-3a8278d5f624?w=600&q=70" alt="Noodles" loading="lazy">
+        <div class="gallery-item-overlay"><div class="gallery-zoom">⊕</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+<div class="lightbox" id="lightbox" onclick="closeLightbox()">
+  <button class="lightbox-close" onclick="closeLightbox()">✕</button>
+  <img src="" alt="" id="lightboxImg">
+</div>
+
+<!-- REVIEWS -->
+<section id="reviews">
+  <div class="container">
+    <div class="text-center reveal">
+      <span class="section-label">Testimonials</span>
+      <h2 class="section-title">What Our Guests Say</h2>
+      <div class="gold-line"></div>
+    </div>
+    <div class="reviews-slider reveal">
+      <div class="reviews-track" id="reviewsTrack">
+        <div class="review-card">
+          <div class="review-quote">"</div>
+          <p class="review-text">Nice ambience with good quality food. The biryani here is outstanding — fragrant and perfectly cooked. Will definitely visit again with the family!</p>
+          <div class="review-author">
+            <div class="review-avatar">R</div>
+            <div>
+              <div class="review-name">Rajesh Kumar</div>
+              <div class="stars">★★★★☆</div>
+              <div class="review-date">via Google · 2 weeks ago</div>
+            </div>
+          </div>
+        </div>
+        <div class="review-card">
+          <div class="review-quote">"</div>
+          <p class="review-text">Positive atmosphere, helpful staff, and brilliant service. The butter chicken is the best I've had in Jamalpur. A hidden gem near the railway station!</p>
+          <div class="review-author">
+            <div class="review-avatar">P</div>
+            <div>
+              <div class="review-name">Priya Singh</div>
+              <div class="stars">★★★★★</div>
+              <div class="review-date">via Google · 1 month ago</div>
+            </div>
+          </div>
+        </div>
+        <div class="review-card">
+          <div class="review-quote">"</div>
+          <p class="review-text">Great food and family-friendly environment. We celebrated my daughter's birthday here and the entire family loved every dish. The tandoori momos are a must-try!</p>
+          <div class="review-author">
+            <div class="review-avatar">A</div>
+            <div>
+              <div class="review-name">Amit Sharma</div>
+              <div class="stars">★★★★☆</div>
+              <div class="review-date">via Google · 3 weeks ago</div>
+            </div>
+          </div>
+        </div>
+        <div class="review-card">
+          <div class="review-quote">"</div>
+          <p class="review-text">Stopped here on our way from Patna. Best masala dosa south of Patna! Service was prompt and the staff were very courteous. Highly recommend.</p>
+          <div class="review-author">
+            <div class="review-avatar">S</div>
+            <div>
+              <div class="review-name">Sunita Devi</div>
+              <div class="stars">★★★★★</div>
+              <div class="review-date">via Google · 2 months ago</div>
+            </div>
+          </div>
+        </div>
+        <div class="review-card">
+          <div class="review-quote">"</div>
+          <p class="review-text">Very affordable prices for the quality you get. The mutton biryani was absolutely lip-smacking. This place deserves to be more well-known!</p>
+          <div class="review-author">
+            <div class="review-avatar">M</div>
+            <div>
+              <div class="review-name">Mohammad Riyaz</div>
+              <div class="stars">★★★★☆</div>
+              <div class="review-date">via Google · 5 weeks ago</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="reviews-nav">
+      <button onclick="slideReviews(-1)">←</button>
+      <button onclick="slideReviews(1)">→</button>
+    </div>
+  </div>
+</section>
+
+<!-- RESERVATION -->
+<section id="reservation" style="background:var(--bg-card)">
+  <div class="container">
+    <div class="text-center reveal">
+      <span class="section-label">Book a Table</span>
+      <h2 class="section-title">Reserve Your Seat</h2>
+      <div class="gold-line"></div>
+      <p class="section-sub">Plan your dining experience in advance. We'll have everything ready for you.</p>
+    </div>
+    <div class="reservation-grid">
+      <div class="reservation-info reveal-left">
+        <h3>Why Dine With Us?</h3>
+        <div class="res-info-item">
+          <div class="res-info-icon">📍</div>
+          <div class="res-info-text">
+            <h4>Location</h4>
+            <p>Jamalpur Railway Station Road,<br>Near Raj Bag Corner, Jamalpur, Bihar 811214</p>
+          </div>
+        </div>
+        <div class="res-info-item">
+          <div class="res-info-icon">🕙</div>
+          <div class="res-info-text">
+            <h4>Opening Hours</h4>
+            <p>Open Daily: 10:00 AM – 10:00 PM</p>
+          </div>
+        </div>
+        <div class="res-info-item">
+          <div class="res-info-icon">📞</div>
+          <div class="res-info-text">
+            <h4>Phone</h4>
+            <p><a href="tel:+919122955101" style="color:var(--gold)">+91 9122955101</a></p>
+          </div>
+        </div>
+        <div class="res-info-item">
+          <div class="res-info-icon">💰</div>
+          <div class="res-info-text">
+            <h4>Price Range</h4>
+            <p>₹200 – ₹400 per person</p>
+          </div>
+        </div>
+        <div class="res-info-item">
+          <div class="res-info-icon">⭐</div>
+          <div class="res-info-text">
+            <h4>Google Rating</h4>
+            <p>3.9 ★ based on 794+ reviews</p>
+          </div>
+        </div>
+        <a href="https://wa.me/919122955101?text=Hi%2C%20I'd%20like%20to%20book%20a%20table%20at%20Rasoi%20Restaurant" class="whatsapp-btn" target="_blank">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          Book via WhatsApp
+        </a>
+      </div>
+      <div class="form-card reveal-right">
+        <h3 style="font-family:'Playfair Display',serif;color:var(--text-primary);margin-bottom:1.5rem;font-size:1.3rem">Make a Reservation</h3>
+        <div class="form-row">
+          <div class="form-group">
+            <label>Full Name</label>
+            <input type="text" class="form-control" placeholder="Your name" id="resName">
+          </div>
+          <div class="form-group">
+            <label>Phone Number</label>
+            <input type="tel" class="form-control" placeholder="+91 XXXXX XXXXX" id="resPhone">
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Email Address</label>
+          <input type="email" class="form-control" placeholder="your@email.com" id="resEmail">
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label>Date</label>
+            <input type="date" class="form-control" id="resDate">
+          </div>
+          <div class="form-group">
+            <label>Time</label>
+            <select class="form-control" id="resTime">
+              <option value="">Select time</option>
+              <option>12:00 PM</option><option>12:30 PM</option>
+              <option>01:00 PM</option><option>01:30 PM</option>
+              <option>02:00 PM</option><option>07:00 PM</option>
+              <option>07:30 PM</option><option>08:00 PM</option>
+              <option>08:30 PM</option><option>09:00 PM</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Number of Guests</label>
+          <select class="form-control" id="resGuests">
+            <option>1 Guest</option><option>2 Guests</option>
+            <option>3 Guests</option><option>4 Guests</option>
+            <option>5 Guests</option><option>6 Guests</option>
+            <option>7+ Guests</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Special Requests</label>
+          <textarea class="form-control" rows="3" placeholder="Any dietary requirements or special occasions?" id="resNotes" style="resize:vertical"></textarea>
+        </div>
+        <button class="btn-primary" style="width:100%;justify-content:center" onclick="submitReservation()">Confirm Reservation</button>
+        <div class="form-success" id="resSuccess">✓ Reservation confirmed! We'll call you at the number provided to confirm.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ORDER -->
+<section class="order-section" id="order">
+  <div class="container">
+    <div class="text-center reveal">
+      <span class="section-label">Online Ordering</span>
+      <h2 class="section-title">Order for Pickup or Delivery</h2>
+      <div class="gold-line"></div>
+    </div>
+    <div class="order-grid">
+      <div>
+        <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:1rem" id="orderItems">
+          <!-- populated by JS -->
+        </div>
+      </div>
+      <div class="cart-area">
+        <div class="cart-card">
+          <div class="cart-title">Your Cart <span class="cart-badge" id="cartCount">0</span></div>
+          <div id="cartItems"><div class="empty-cart">🛒 Your cart is empty.<br>Add items to get started.</div></div>
+          <div id="cartTotalRow" style="display:none">
+            <div class="cart-total"><span>Subtotal</span><span id="cartTotal">₹0</span></div>
+            <div style="font-size:0.75rem;color:var(--text-dim);margin-top:0.5rem">Free delivery within 3 km • Minimum ₹200</div>
+            <button class="btn-primary" style="width:100%;margin-top:1rem" onclick="checkout()">Proceed to Checkout →</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="container">
+    <div class="text-center reveal">
+      <span class="section-label">Get in Touch</span>
+      <h2 class="section-title">Find Us</h2>
+      <div class="gold-line"></div>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-info-cards reveal-left">
+        <div class="contact-card">
+          <div class="contact-icon">📍</div>
+          <div class="contact-text">
+            <h4>Address</h4>
+            <p>Navtoliya, Bindwara<br>Munger, Bihar 811201</p>
+          </div>
+        </div>
+        <div class="contact-card">
+          <div class="contact-icon">📞</div>
+          <div class="contact-text">
+            <h4>Phone</h4>
+            <a href="tel:+9109990726273">+91 099907 26273</a>
+          </div>
+        </div>
+        <div class="contact-card">
+          <div class="contact-icon">🕙</div>
+          <div class="contact-text">
+            <h4>Opening Hours</h4>
+            <p>Monday – Sunday<br>10:00 AM – 10:00 PM</p>
+          </div>
+        </div>
+        <div class="contact-card">
+          <div class="contact-icon">💬</div>
+          <div class="contact-text">
+            <h4>WhatsApp</h4>
+            <a href="https://wa.me/9109990726273" target="_blank">Message us on WhatsApp</a>
+          </div>
+        </div>
+        <div style="margin-top:0.5rem">
+          <h4 style="font-size:0.8rem;letter-spacing:2px;text-transform:uppercase;color:var(--gold);margin-bottom:0.75rem">Quick Contact Form</h4>
+          <div class="form-group"><input type="text" class="form-control" placeholder="Your name" id="cName"></div>
+          <div class="form-group"><input type="email" class="form-control" placeholder="Email address" id="cEmail"></div>
+          <div class="form-group"><textarea class="form-control" rows="3" placeholder="Your message..." id="cMsg" style="resize:vertical"></textarea></div>
+          <button class="btn-primary" onclick="sendContact()">Send Message</button>
+          <div class="form-success" id="contactSuccess" style="margin-top:0.75rem">✓ Message received! We'll respond within 24 hours.</div>
+        </div>
+      </div>
+      <div class="reveal-right">
+        <div class="map-container">
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3601.7!2d86.4931!3d25.3064!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjXCsDE4JzIzLjAiTiA4NsKwMjknMzUuMiJF!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin" loading="lazy" title="RASOI Restaurant location map" allowfullscreen referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+        <div style="background:rgba(255,255,255,0.03);border:1px solid var(--border-gold);border-radius:var(--radius-md);padding:2rem;margin-top:1.5rem">
+          <h4 style="font-family:'Playfair Display',serif;color:var(--text-primary);margin-bottom:1rem">Cuisines We Serve</h4>
+          <div style="display:flex;flex-wrap:wrap;gap:0.5rem">
+            <span style="background:rgba(201,168,76,0.1);border:1px solid var(--border-gold);padding:5px 14px;border-radius:20px;font-size:0.8rem;color:var(--text-muted)">North Indian</span>
+            <span style="background:rgba(201,168,76,0.1);border:1px solid var(--border-gold);padding:5px 14px;border-radius:20px;font-size:0.8rem;color:var(--text-muted)">Chinese</span>
+            <span style="background:rgba(201,168,76,0.1);border:1px solid var(--border-gold);padding:5px 14px;border-radius:20px;font-size:0.8rem;color:var(--text-muted)">Mughlai</span>
+            <span style="background:rgba(201,168,76,0.1);border:1px solid var(--border-gold);padding:5px 14px;border-radius:20px;font-size:0.8rem;color:var(--text-muted)">South Indian</span>
+            <span style="background:rgba(201,168,76,0.1);border:1px solid var(--border-gold);padding:5px 14px;border-radius:20px;font-size:0.8rem;color:var(--text-muted)">Biryani</span>
+            <span style="background:rgba(201,168,76,0.1);border:1px solid var(--border-gold);padding:5px 14px;border-radius:20px;font-size:0.8rem;color:var(--text-muted)">Tandoori</span>
+            <span style="background:rgba(201,168,76,0.1);border:1px solid var(--border-gold);padding:5px 14px;border-radius:20px;font-size:0.8rem;color:var(--text-muted)">Fast Food</span>
+            <span style="background:rgba(201,168,76,0.1);border:1px solid var(--border-gold);padding:5px 14px;border-radius:20px;font-size:0.8rem;color:var(--text-muted)">Momos</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand">THE MUNGERIAN'S</div>
+        <p class="footer-desc">We Cook Happiness. Authentic flavours from across India, served with warmth and love in the heart of Munger since 2015.</p>
+        <div class="footer-social">
+          <a href="#" class="social-btn" title="Instagram">📷</a>
+          <a href="#" class="social-btn" title="Facebook">👥</a>
+          <a href="#" class="social-btn" title="YouTube">▶</a>
+          <a href="https://wa.me/919122955101" class="social-btn" title="WhatsApp">💬</a>
+        </div>
+      </div>
+      <div>
+        <div class="footer-heading">Quick Links</div>
+        <ul class="footer-links">
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#menu">Our Menu</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#reservation">Reservations</a></li>
+          <li><a href="#order">Order Online</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-heading">Our Hours</div>
+        <ul class="footer-hours">
+          <li><span>Mon – Sun</span><span style="color:var(--gold)">10 AM – 10 PM</span></li>
+          <li><span>Last Order</span><span style="color:var(--gold)">9:30 PM</span></li>
+          <li><span>Kitchen</span><span style="color:var(--gold)">Open Daily</span></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-heading">Newsletter</div>
+        <p style="font-size:0.82rem;color:var(--text-dim);margin-bottom:1rem;line-height:1.7">Get exclusive deals and menu updates.</p>
+        <div class="newsletter-form">
+          <input type="email" placeholder="your@email.com" id="nlEmail">
+          <button onclick="subscribeNewsletter()">→</button>
+        </div>
+        <div style="margin-top:1.5rem">
+          <div class="footer-heading">Contact</div>
+          <p style="font-size:0.82rem;color:var(--text-dim);line-height:1.8">
+            📍 Navtoliya, Bindwara<br>
+            Munger, Bihar 811201<br>
+            📞 <a href="tel:+91 099907 26273" style="color:var(--text-dim);text-decoration:none">+91 099907 26273</a>
+          </p>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p class="footer-copy">© 2025 THE MUNGERIAN'S Restaurant, Munger. All rights reserved. Crafted with ❤️ in Bihar.</p>
+      <p class="footer-copy">FSSAI Licensed · GST Registered</p>
+    </div>
+  </div>
+</footer>
+
+<!-- FLOATING BUTTONS -->
+<a href="https://wa.me/919122955101?text=Hi%2C%20I'd%20like%20to%20place%20an%20order%20or%20make%20a%20reservation!" class="floating-wa" target="_blank" title="Chat on WhatsApp">
+  <svg width="28" height="28" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+</a>
+<button class="back-to-top" id="backTop" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+
+<script>
+// ===== LOADER =====
+window.addEventListener('load',()=>{
+  setTimeout(()=>{
+    document.getElementById('loader').classList.add('hidden');
+    document.querySelector('.hero-bg').style.transform='scale(1)';
+  },1200);
+});
+
+// ===== PARTICLES =====
+(function(){
+  const c=document.getElementById('particles');
+  for(let i=0;i<20;i++){
+    const p=document.createElement('div');
+    p.className='particle';
+    p.style.cssText=`left:${Math.random()*100}%;top:${Math.random()*100}%;animation-duration:${6+Math.random()*10}s;animation-delay:${Math.random()*8}s;`;
+    c.appendChild(p);
+  }
+})();
+
+// ===== NAV =====
+const nav=document.getElementById('navbar');
+window.addEventListener('scroll',()=>{
+  nav.classList.toggle('scrolled',window.scrollY>80);
+  document.getElementById('backTop').classList.toggle('show',window.scrollY>400);
+});
+function toggleMobile(){document.getElementById('mobileMenu').classList.toggle('open')}
+
+// ===== DARK/LIGHT =====
+let isLight=false;
+function toggleMode(){
+  isLight=!isLight;
+  document.body.classList.toggle('light-mode',isLight);
+  document.querySelector('.dark-toggle').textContent=isLight?'🌙':'☀️';
+}
+
+// ===== REVEAL =====
+const ro=new IntersectionObserver((es)=>{
+  es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');if(e.target.dataset.target)animCounter(e.target);}});
+},{threshold:0.15});
+document.querySelectorAll('.reveal,.reveal-left,.reveal-right,[data-target]').forEach(el=>ro.observe(el));
+
+// ===== COUNTER =====
+function animCounter(el){
+  const target=parseInt(el.dataset.target);
+  const dur=2000;
+  const step=target/dur*16;
+  let cur=0;
+  const t=setInterval(()=>{
+    cur=Math.min(cur+step,target);
+    el.textContent=target>=1000?Math.floor(cur).toLocaleString()+'+':Math.floor(cur)+'+';
+    if(cur>=target)clearInterval(t);
+  },16);
+}
+
+// ===== MENU TABS =====
+let currentTab='all';
+function switchTab(btn,cat){
+  document.querySelectorAll('.menu-tab').forEach(b=>b.classList.remove('active'));
+  btn.classList.add('active');
+  currentTab=cat;
+  filterMenu();
+}
+function filterMenu(){
+  const q=document.getElementById('menuSearch').value.toLowerCase();
+  document.querySelectorAll('.menu-item').forEach(item=>{
+    const catMatch=currentTab==='all'||item.dataset.cat===currentTab;
+    const nameMatch=item.dataset.name.toLowerCase().includes(q)||item.querySelector('h4').textContent.toLowerCase().includes(q);
+    item.style.display=(catMatch&&nameMatch)?'flex':'none';
+  });
+}
+
+// ===== GALLERY =====
+function filterGallery(btn,cat){
+  document.querySelectorAll('.gallery-filter').forEach(b=>b.classList.remove('active'));
+  btn.classList.add('active');
+  document.querySelectorAll('.gallery-item').forEach(item=>{
+    item.style.display=(cat==='all'||item.dataset.cat===cat)?'block':'none';
+  });
+}
+function openLightbox(src){
+  document.getElementById('lightboxImg').src=src;
+  document.getElementById('lightbox').classList.add('open');
+  document.body.style.overflow='hidden';
+}
+function closeLightbox(){
+  document.getElementById('lightbox').classList.remove('open');
+  document.body.style.overflow='';
+}
+
+// ===== REVIEWS SLIDER =====
+let reviewPos=0;
+function slideReviews(dir){
+  const track=document.getElementById('reviewsTrack');
+  const cards=track.querySelectorAll('.review-card');
+  const max=cards.length-2;
+  reviewPos=Math.max(0,Math.min(reviewPos+dir,max));
+  const cardW=cards[0].offsetWidth+24;
+  track.style.transform=`translateX(-${reviewPos*cardW}px)`;
+}
+
+// ===== RESERVATION =====
+function submitReservation(){
+  const n=document.getElementById('resName').value.trim();
+  const p=document.getElementById('resPhone').value.trim();
+  const d=document.getElementById('resDate').value;
+  const t=document.getElementById('resTime').value;
+  if(!n||!p||!d||!t){alert('Please fill in Name, Phone, Date, and Time.');return;}
+  document.getElementById('resSuccess').style.display='block';
+  setTimeout(()=>document.getElementById('resSuccess').style.display='none',5000);
+}
+
+// ===== CONTACT =====
+function sendContact(){
+  const n=document.getElementById('cName').value.trim();
+  const m=document.getElementById('cMsg').value.trim();
+  if(!n||!m){alert('Please enter your name and message.');return;}
+  document.getElementById('contactSuccess').style.display='block';
+  setTimeout(()=>document.getElementById('contactSuccess').style.display='none',5000);
+}
+
+// ===== NEWSLETTER =====
+function subscribeNewsletter(){
+  const e=document.getElementById('nlEmail').value.trim();
+  if(!e||!e.includes('@')){alert('Please enter a valid email.');return;}
+  alert('✓ Subscribed! Welcome to the Rasoi family.');
+  document.getElementById('nlEmail').value='';
+}
+
+// ===== ORDER SYSTEM =====
+const orderMenuData=[
+  {id:1,name:'Chicken Biryani',price:220,veg:false,img:'https://images.unsplash.com/photo-1563379091339-03246963d096?w=300&q=70'},
+  {id:2,name:'Butter Chicken',price:240,veg:false,img:'https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?w=300&q=70'},
+  {id:3,name:'Paneer Butter Masala',price:200,veg:true,img:'https://images.unsplash.com/photo-1585937421612-70a008356fbe?w=300&q=70'},
+  {id:4,name:'Dal Makhani',price:160,veg:true,img:'https://images.unsplash.com/photo-1546833999-b9f581a1996d?w=300&q=70'},
+  {id:5,name:'Veg Biryani',price:190,veg:true,img:'https://images.unsplash.com/photo-1596797038530-2c107229654b?w=300&q=70'},
+  {id:6,name:'Chicken Chow Mein',price:180,veg:false,img:'https://images.unsplash.com/photo-1569718212165-3a8278d5f624?w=300&q=70'},
+  {id:7,name:'Tandoori Momos',price:140,veg:false,img:'https://images.unsplash.com/photo-1606491956689-2ea866880c84?w=300&q=70'},
+  {id:8,name:'Masala Dosa',price:120,veg:true,img:'https://images.unsplash.com/photo-1630408656834-8cff76b36da4?w=300&q=70'},
+  {id:9,name:'Gulab Jamun',price:80,veg:true,img:'https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=300&q=70'},
+  {id:10,name:'Mango Lassi',price:80,veg:true,img:'https://images.unsplash.com/photo-1553530666-ba11a7da3888?w=300&q=70'},
+];
+let cart={};
+function buildOrderGrid(){
+  const g=document.getElementById('orderItems');
+  g.innerHTML=orderMenuData.map(item=>`
+    <div style="background:rgba(255,255,255,0.03);border:1px solid var(--border-gold);border-radius:var(--radius-md);overflow:hidden;transition:var(--transition)" onmouseover="this.style.transform='translateY(-4px)'" onmouseout="this.style.transform=''">
+      <img src="${item.img}" alt="${item.name}" style="width:100%;height:160px;object-fit:cover" loading="lazy">
+      <div style="padding:1rem">
+        <div style="display:flex;align-items:center;gap:4px;margin-bottom:4px">
+          ${item.veg?'<span style="display:inline-block;width:12px;height:12px;border:1.5px solid #2ecc71;border-radius:2px;position:relative;flex-shrink:0"><span style="position:absolute;inset:2px;background:#2ecc71;border-radius:50%;display:block"></span></span>':'<span style="display:inline-block;width:12px;height:12px;border:1.5px solid #e74c3c;border-radius:2px;flex-shrink:0"></span>'}
+          <h4 style="font-size:0.9rem;font-weight:600;color:var(--text-primary)">${item.name}</h4>
+        </div>
+        <div style="display:flex;align-items:center;justify-content:space-between;margin-top:0.75rem">
+          <span style="font-family:'Playfair Display',serif;color:var(--gold);font-weight:700">₹${item.price}</span>
+          <div id="ctrl_${item.id}">
+            <button class="btn-primary" style="padding:0.4rem 1rem;font-size:0.75rem" onclick="addToCart(${item.id})">+ Add</button>
+          </div>
+        </div>
+      </div>
+    </div>`).join('');
+}
+function addToCart(id){
+  cart[id]=(cart[id]||0)+1;
+  updateCtrl(id);
+  renderCart();
+}
+function removeFromCart(id){
+  if(!cart[id])return;
+  cart[id]--;
+  if(cart[id]<=0)delete cart[id];
+  updateCtrl(id);
+  renderCart();
+}
+function updateCtrl(id){
+  const el=document.getElementById('ctrl_'+id);
+  if(!el)return;
+  const qty=cart[id]||0;
+  if(qty===0){el.innerHTML=`<button class="btn-primary" style="padding:0.4rem 1rem;font-size:0.75rem" onclick="addToCart(${id})">+ Add</button>`;}
+  else{el.innerHTML=`<div style="display:flex;align-items:center;gap:0.5rem"><button class="qty-btn" onclick="removeFromCart(${id})">−</button><span style="font-weight:600;color:var(--text-primary);min-width:20px;text-align:center">${qty}</span><button class="qty-btn" onclick="addToCart(${id})">+</button></div>`;}
+}
+function renderCart(){
+  const keys=Object.keys(cart);
+  const countEl=document.getElementById('cartCount');
+  const totalEl=document.getElementById('cartTotal');
+  const totalRow=document.getElementById('cartTotalRow');
+  const itemsEl=document.getElementById('cartItems');
+  countEl.textContent=keys.reduce((a,k)=>a+(cart[k]||0),0);
+  if(keys.length===0){itemsEl.innerHTML='<div class="empty-cart">🛒 Your cart is empty.<br>Add items to get started.</div>';totalRow.style.display='none';return;}
+  let total=0;
+  itemsEl.innerHTML=keys.map(id=>{
+    const item=orderMenuData.find(i=>i.id==id);
+    const sub=item.price*cart[id];
+    total+=sub;
+    return`<div class="cart-item"><span class="cart-item-name">${item.name}<br><small style="color:var(--text-dim)">×${cart[id]}</small></span><div class="cart-qty"><button class="qty-btn" onclick="removeFromCart(${id})">−</button><span class="qty-num">${cart[id]}</span><button class="qty-btn" onclick="addToCart(${id})">+</button></div><span class="cart-item-price">₹${sub}</span></div>`;
+  }).join('');
+  totalEl.textContent='₹'+total;
+  totalRow.style.display='block';
+}
+function checkout(){
+  const keys=Object.keys(cart);
+  if(!keys.length){alert('Your cart is empty!');return;}
+  alert('✓ Order placed! Our team will call you at +91 9122955101 to confirm your order. Estimated delivery: 30–45 minutes.');
+  cart={};
+  orderMenuData.forEach(i=>updateCtrl(i.id));
+  renderCart();
+}
+buildOrderGrid();
+
+// ===== PARALLAX =====
+window.addEventListener('scroll',()=>{
+  const bg=document.getElementById('heroBg');
+  if(bg)bg.style.transform=`scale(1.1) translateY(${window.scrollY*0.25}px)`;
+});
+</script>
+</body>
+</html>
